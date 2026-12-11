@@ -1,0 +1,48 @@
+{
+  "selection_rule": "Highest development mean event F1; pair F1 breaks ties",
+  "development_subjects": [
+    "S1",
+    "S3",
+    "S4",
+    "S6"
+  ],
+  "reserved_holdout_subjects": [
+    "S2",
+    "S5"
+  ],
+  "selected_resting_threshold": 1.0,
+  "development": {
+    "resting_threshold": 1.0,
+    "split": "development",
+    "subjects": 4,
+    "mean_event_precision": 0.9189224240410887,
+    "mean_event_recall": 0.8377118644067796,
+    "mean_event_f1": 0.8742053114606789,
+    "mean_pair_precision": 0.4593681181181181,
+    "mean_pair_recall": 0.423728813559322,
+    "mean_pair_f1": 0.43992308951383813,
+    "total_candidates": 2156,
+    "total_blink_rejections": 1168
+  },
+  "holdout": [
+    {
+      "resting_threshold": 1.0,
+      "split": "holdout",
+      "subjects": 2,
+      "mean_event_precision": 0.9527389044382247,
+      "mean_event_recall": 0.5754237288135593,
+      "mean_event_f1": 0.7138435754189942,
+      "mean_pair_precision": 0.2894091847265222,
+      "mean_pair_recall": 0.17288135593220338,
+      "mean_pair_f1": 0.2153658547520096,
+      "total_candidates": 715,
+      "total_blink_rejections": 578
+    }
+  ],
+  "other_settings": {
+    "calibration_percentile": 95,
+    "blink_limit_units": 400,
+    "min_trigger_samples": 5
+  },
+  "caution": "Offline diagnostic; thresholds are marker-calibrated and the holdout contains only S2 and S5."
+}

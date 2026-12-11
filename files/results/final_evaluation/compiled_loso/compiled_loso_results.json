@@ -1,0 +1,129 @@
+{
+  "evaluation": "pooled leave-one-subject-out (LOSO), Extra Trees direction classification",
+  "model": "ExtraTrees",
+  "class_order": [
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "UP"
+  ],
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "heldout_folds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "n_evaluated_samples": 1279,
+  "overall_accuracy": 0.9108678655199375,
+  "macro_precision": 0.8819366359126938,
+  "macro_recall": 0.879202609697375,
+  "macro_f1": 0.8801870292695775,
+  "weighted_f1": 0.9109002724462745,
+  "confusion_matrix_counts": [
+    [
+      149,
+      20,
+      11,
+      0
+    ],
+    [
+      13,
+      458,
+      2,
+      12
+    ],
+    [
+      5,
+      2,
+      446,
+      22
+    ],
+    [
+      1,
+      11,
+      15,
+      112
+    ]
+  ],
+  "confusion_matrix_normalized_percent_by_actual_class": [
+    [
+      82.77777777777777,
+      11.11111111111111,
+      6.111111111111111,
+      0.0
+    ],
+    [
+      2.6804123711340204,
+      94.43298969072164,
+      0.4123711340206186,
+      2.4742268041237114
+    ],
+    [
+      1.0526315789473684,
+      0.42105263157894735,
+      93.89473684210526,
+      4.631578947368421
+    ],
+    [
+      0.7194244604316548,
+      7.913669064748201,
+      10.79136690647482,
+      80.57553956834532
+    ]
+  ],
+  "per_subject_metrics": [
+    {
+      "subject": "S1",
+      "n_evaluated_samples": 263,
+      "accuracy": 0.9277566539923955
+    },
+    {
+      "subject": "S2",
+      "n_evaluated_samples": 206,
+      "accuracy": 0.9271844660194175
+    },
+    {
+      "subject": "S3",
+      "n_evaluated_samples": 213,
+      "accuracy": 0.9248826291079812
+    },
+    {
+      "subject": "S4",
+      "n_evaluated_samples": 232,
+      "accuracy": 0.8620689655172413
+    },
+    {
+      "subject": "S5",
+      "n_evaluated_samples": 163,
+      "accuracy": 0.9079754601226994
+    },
+    {
+      "subject": "S6",
+      "n_evaluated_samples": 202,
+      "accuracy": 0.9158415841584159
+    }
+  ],
+  "methodology": {
+    "prediction_unit": "detected and paired forward EOG events matched one-to-one to a directional ControlSignal reference phase",
+    "labels": "TargetGA direction labels attached offline to reference forward phases; ground truth is used to align and score, not to produce the EOG event features or classifier predictions",
+    "event_detection": "continuous EOG-only detector with fixed 5.0 signal-units/sample high trigger and 2.0 signal-units/sample resting threshold for all subjects; first-ten-marker threshold calibration bypassed",
+    "validation": "one subject held out per fold; scaler and classifier fitted only on examples from the other subjects",
+    "preprocessing": "deterministic EOG-only filtering and derivatives; no subject-fitted preprocessing parameters",
+    "scope": "conditional direction-classification metrics on matched detected forward events; not end-to-end detection, pairing, and classification accuracy",
+    "excluded_from_confusion_matrix": "unmatched or non-directional detections, which do not have one of the four reference direction labels"
+  },
+  "source_files": {
+    "predictions": "c:\\Users\\ASHISH\\Desktop\\acc_project\\files\\results\\final_evaluation\\compiled_loso\\fold_evaluation\\loso_predictions.csv",
+    "fold_metrics": "c:\\Users\\ASHISH\\Desktop\\acc_project\\files\\results\\final_evaluation\\compiled_loso\\fold_evaluation\\loso_subject_metrics.csv"
+  }
+}

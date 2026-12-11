@@ -1,0 +1,2 @@
+Selected resting threshold by development peak-phase F1: 2
+Holdout subjects: S2, S5. This phase-hit metric scores peak membership, not physiological boundaries.

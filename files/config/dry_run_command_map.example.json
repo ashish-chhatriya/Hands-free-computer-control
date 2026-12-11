@@ -1,0 +1,18 @@
+{
+  "LEFT": {
+    "action": "LOG_LEFT_GESTURE",
+    "description": "Example intent only; no keyboard or mouse input is sent."
+  },
+  "RIGHT": {
+    "action": "LOG_RIGHT_GESTURE",
+    "description": "Example intent only; no keyboard or mouse input is sent."
+  },
+  "UP": {
+    "action": "LOG_UP_GESTURE",
+    "description": "Example intent only; no keyboard or mouse input is sent."
+  },
+  "DOWN": {
+    "action": "LOG_DOWN_GESTURE",
+    "description": "Example intent only; no keyboard or mouse input is sent."
+  }
+}

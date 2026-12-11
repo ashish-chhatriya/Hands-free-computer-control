@@ -1,0 +1,2 @@
+accuracy,precision_macro,recall_macro,f1_macro,n_trials,n_folds,mean_subject_accuracy,std_subject_accuracy
+0.9005,0.8755,0.8655,0.8702,1779,6,0.9005,0.0349

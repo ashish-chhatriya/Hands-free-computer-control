@@ -1,0 +1,50 @@
+{
+  "selection_rule": "Highest mean candidate event F1 over S1/S3/S4/S6; pair F1 breaks ties",
+  "development_subjects": [
+    "S1",
+    "S3",
+    "S4",
+    "S6"
+  ],
+  "reserved_holdout_subjects": [
+    "S2",
+    "S5"
+  ],
+  "selected_configuration": "p95_blink400_dwell5",
+  "selected_parameters": {
+    "calibration_percentile": 95.0,
+    "blink_limit_units": 400.0,
+    "min_trigger_samples": 5
+  },
+  "development_metrics": {
+    "mean_event_precision": 0.9189224240410887,
+    "mean_event_recall": 0.8377118644067796,
+    "mean_event_f1": 0.8742053114606789,
+    "mean_pair_precision": 0.4593681181181181,
+    "mean_pair_recall": 0.423728813559322,
+    "mean_pair_f1": 0.43992308951383813
+  },
+  "holdout_metrics": [
+    {
+      "configuration": "p95_blink400_dwell5",
+      "split": "development",
+      "mean_event_precision": 0.9189224240410887,
+      "mean_event_recall": 0.8377118644067796,
+      "mean_event_f1": 0.8742053114606789,
+      "mean_pair_precision": 0.4593681181181181,
+      "mean_pair_recall": 0.423728813559322,
+      "mean_pair_f1": 0.43992308951383813
+    },
+    {
+      "configuration": "p95_blink400_dwell5",
+      "split": "holdout",
+      "mean_event_precision": 0.9527389044382247,
+      "mean_event_recall": 0.5754237288135593,
+      "mean_event_f1": 0.7138435754189942,
+      "mean_pair_precision": 0.2894091847265222,
+      "mean_pair_recall": 0.17288135593220338,
+      "mean_pair_f1": 0.2153658547520096
+    }
+  ],
+  "caution": "Holdout results are a small two-subject diagnostic; thresholds still use the first ten reference-marked movements for simulated calibration."
+}

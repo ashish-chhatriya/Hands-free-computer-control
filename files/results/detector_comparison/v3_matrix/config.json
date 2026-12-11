@@ -1,0 +1,72 @@
+{
+  "variants": [
+    {
+      "name": "v2_calibrated",
+      "kind": "v2"
+    },
+    {
+      "name": "v2_time_pair_175",
+      "kind": "v2",
+      "pairing": "time",
+      "require_opposite": false
+    },
+    {
+      "name": "v2_time_pair_175_opposite",
+      "kind": "v2",
+      "pairing": "time",
+      "require_opposite": true
+    },
+    {
+      "name": "v3_combined_k4",
+      "kind": "v3",
+      "strategy": "robust_combined",
+      "onset_sigma": 4.0
+    },
+    {
+      "name": "v3_combined_k6",
+      "kind": "v3",
+      "strategy": "robust_combined",
+      "onset_sigma": 6.0
+    },
+    {
+      "name": "v3_combined_k8",
+      "kind": "v3",
+      "strategy": "robust_combined",
+      "onset_sigma": 8.0
+    },
+    {
+      "name": "v3_separate_k4",
+      "kind": "v3",
+      "strategy": "separate",
+      "onset_sigma": 4.0
+    },
+    {
+      "name": "v3_separate_k6",
+      "kind": "v3",
+      "strategy": "separate",
+      "onset_sigma": 6.0
+    },
+    {
+      "name": "v3_separate_k8",
+      "kind": "v3",
+      "strategy": "separate",
+      "onset_sigma": 8.0
+    },
+    {
+      "name": "v3_combined_k6_no_extra_highpass",
+      "kind": "v3",
+      "strategy": "robust_combined",
+      "onset_sigma": 6.0,
+      "highpass_hz": null
+    }
+  ],
+  "match_rule": "one-to-one Hungarian assignment; interval IoU >= 0.10; maximize match count, then IoU",
+  "evaluation_region": "after first 10 marker-defined saccade runs",
+  "v3_noise_estimation": "median/MAD estimated from the lower 70% of the entire supplied recording; offline and unsupervised",
+  "v3_inference_inputs": [
+    "horizontal_eog",
+    "vertical_eog",
+    "fs"
+  ],
+  "note": "Exploratory detector comparison; no variant selected as final model."
+}

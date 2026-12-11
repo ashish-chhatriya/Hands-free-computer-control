@@ -1,0 +1,60 @@
+{
+  "detector": "v2 continuous EOG detector; fixed high threshold from CLI or (legacy default) subject-specific calibration",
+  "trigger_threshold_source": "per_subject_ControlSignal_calibration",
+  "fixed_trigger_threshold": null,
+  "calibration_samples_excluded_from_scoring": true,
+  "labels": "TargetGA row for the matched ControlSignal forward phase; only matched predicted-forward windows train the classifier",
+  "feature_set": "baseline16",
+  "feature_columns": [
+    "h_mean",
+    "h_std",
+    "h_min",
+    "h_max",
+    "h_range",
+    "h_rms",
+    "h_energy",
+    "h_max_deriv",
+    "v_mean",
+    "v_std",
+    "v_min",
+    "v_max",
+    "v_range",
+    "v_rms",
+    "v_energy",
+    "v_max_deriv"
+  ],
+  "center_threshold_degrees": 2.0,
+  "pairing": "time-aware, max onset gap 1.75 s, no direction constraint",
+  "resting_threshold_units_per_sample": 1.0,
+  "event_matching_rule": "interval_iou",
+  "models": {
+    "RandomForest": {
+      "n_estimators": 200,
+      "random_state": 42
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale"
+    },
+    "ExtraTrees": {
+      "n_estimators": 200,
+      "random_state": 42
+    }
+  },
+  "scaler": "StandardScaler fitted on training data only",
+  "event_match_rule": "one-to-one Hungarian assignment; interval IoU >= 0.10; maximize match count, then IoU",
+  "inference_detector_inputs": [
+    "EOG horizontal",
+    "EOG vertical",
+    "sampling rate",
+    "threshold or prompted calibration intervals",
+    "resting threshold",
+    "optional classifier artifact"
+  ],
+  "limitations": [
+    "Detector thresholds were calibrated using marker-defined windows during development.",
+    "No confidence gating or live streaming evaluation.",
+    "Center targets are not a trained classifier class; predicted commands on center targets count as false commands in end-to-end precision."
+  ]
+}

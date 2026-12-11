@@ -1,0 +1,112 @@
+
+===== data_loader =====
+def load_all_subjects(subjects=['S1', 'S2', 'S3', 'S4', 'S5', 'S6'], data_path='DATASET/')
+    Load every subject that can be read; skipped subjects are reported.
+def load_subject(subject, data_path='DATASET/')
+def read_mat_variable(path, name)
+    Return variable `name` from a .mat file (falls back to the only variable).
+
+===== segmentation =====
+def _deflection(x)
+def _layout_rows(events, tg, zero)
+    Yield (layout_name, {event_index: row_index} for forward events, structure_ok, note).
+def find_control_runs(control)
+def match_forward_targets(events, target_ga, threshold=2.0, min_sign_agreement=0.7)
+    Annotate events in place (target_h/v, target_row, target_matched, ...). Returns a report dict.
+def segment_all_subjects(all_subject_data, fs=256, threshold=2.0)
+def segment_events(sdata, fs=256, threshold=2.0)
+    Segment one subject into events; stores the matching report in sdata['target_match_report'].
+
+===== labels =====
+def assign_directional_labels(feature_df, threshold=2.0)
+def get_ml_ready_dataset(labeled_df, drop_center=True)
+def label_from_target(h, v, threshold=2.0)
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S1\EOG.mat ---
+  EOG: ndarray shape=(2, 312338) dtype=float64 min=-6032 max=1499 nonzero=624672
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S1\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 312338) dtype=uint8 min=1 max=30 nonzero=312338
+    value counts: {1: 78078, 2: 77866, 3: 156393, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S1\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-22.71 max=22.56 nonzero=600
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S2\EOG.mat ---
+  EOG: ndarray shape=(2, 312190) dtype=float64 min=-2128 max=2840 nonzero=624376
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S2\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 312190) dtype=uint8 min=1 max=30 nonzero=312190
+    value counts: {1: 77942, 2: 77936, 3: 156311, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S2\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-22.32 max=22.67 nonzero=600
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S3\EOG.mat ---
+  EOG: ndarray shape=(2, 312283) dtype=float64 min=-2463 max=2662 nonzero=624562
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S3\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 312283) dtype=uint8 min=1 max=30 nonzero=312283
+    value counts: {1: 78113, 2: 78044, 3: 156125, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S3\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-23.02 max=22.96 nonzero=600
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S4\EOG.mat ---
+  EOG: ndarray shape=(2, 311749) dtype=float64 min=-1730 max=510.2 nonzero=623494
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S4\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 311749) dtype=uint8 min=1 max=30 nonzero=311749
+    value counts: {1: 77917, 2: 77985, 3: 155846, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S4\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-22.98 max=22.88 nonzero=600
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S5\EOG.mat ---
+  EOG: ndarray shape=(2, 312392) dtype=float64 min=-1780 max=2522 nonzero=624780
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S5\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 312392) dtype=uint8 min=1 max=30 nonzero=312392
+    value counts: {1: 78108, 2: 78094, 3: 156189, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S5\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-22.76 max=22.69 nonzero=600
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S6\EOG.mat ---
+  EOG: ndarray shape=(2, 322983) dtype=float64 min=-576.2 max=1195 nonzero=645961
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S6\ControlSignal.mat ---
+  ControlSignal: ndarray shape=(1, 322983) dtype=uint8 min=1 max=30 nonzero=322983
+    value counts: {1: 81052, 2: 83566, 3: 158364, 30: 1}
+
+--- C:\Users\ASHISH\Desktop\acc_project\DATASET\S6\TargetGA.mat ---
+  TargetGA: ndarray shape=(600, 2) dtype=float64 min=-22.95 max=22.94 nonzero=600
+
+===== loader return value =====
+type: dict
+subjects: ['S1', 'S2', 'S3', 'S4', 'S5', 'S6']
+S1: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 312338), ControlSignal=(312338,), TargetGA=(600, 2)
+S2: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 312190), ControlSignal=(312190,), TargetGA=(600, 2)
+S3: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 312283), ControlSignal=(312283,), TargetGA=(600, 2)
+S4: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 311749), ControlSignal=(311749,), TargetGA=(600, 2)
+S5: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 312392), ControlSignal=(312392,), TargetGA=(600, 2)
+S6: dict, keys=['subject', 'EOG', 'ControlSignal', 'TargetGA', 'horizontal_eog', 'vertical_eog'], EOG=(2, 322983), ControlSignal=(322983,), TargetGA=(600, 2)
+
+ControlSignal.ControlSignal unique (first 20): [ 1  2  3 30]
+
+TargetGA.TargetGA unique (first 20): [-22.7118246  -22.58073193 -22.54238042 -21.70904472 -21.59905343
+ -21.54572406 -21.48149826 -21.10347899 -20.77286788 -20.61491864
+ -20.5402297  -20.48880976 -20.47074098 -20.45480879 -19.91426338
+ -19.83413026 -19.76975394 -19.48988718 -19.36659562 -19.27984719]
+
+TargetGA first 10 rows:
+ [[ -3.80653656  -1.0377855 ]
+ [  0.           0.        ]
+ [ 19.47069849 -13.19181552]
+ [  0.           0.        ]
+ [ 13.95501766  11.27078733]
+ [  0.           0.        ]
+ [ 21.34328065   1.55127415]
+ [  0.           0.        ]
+ [  7.54448852  10.52750209]
+ [  0.           0.        ]]

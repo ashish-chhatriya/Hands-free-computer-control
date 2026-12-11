@@ -1,0 +1,2821 @@
+{
+  "actions": [
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 5252,
+      "pair_id": 5,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 6289,
+      "pair_id": 6,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 7327,
+      "pair_id": 7,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 8369,
+      "pair_id": 8,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 9408,
+      "pair_id": 9,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 10449,
+      "pair_id": 10,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 11515,
+      "pair_id": 11,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 12560,
+      "pair_id": 12,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 13583,
+      "pair_id": 13,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 14623,
+      "pair_id": 14,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 15665,
+      "pair_id": 15,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 16698,
+      "pair_id": 16,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 17750,
+      "pair_id": 17,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 18799,
+      "pair_id": 18,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 19835,
+      "pair_id": 19,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 20865,
+      "pair_id": 20,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 22863,
+      "pair_id": 21,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 23911,
+      "pair_id": 22,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 24941,
+      "pair_id": 23,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 25627,
+      "pair_id": 24,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 0.975,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 27020,
+      "pair_id": 25,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 28083,
+      "pair_id": 26,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 29105,
+      "pair_id": 27,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 30163,
+      "pair_id": 28,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 31201,
+      "pair_id": 29,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 32230,
+      "pair_id": 30,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 33276,
+      "pair_id": 31,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 34312,
+      "pair_id": 32,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 35353,
+      "pair_id": 33,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 36377,
+      "pair_id": 34,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 37434,
+      "pair_id": 35,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 38478,
+      "pair_id": 36,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 39515,
+      "pair_id": 37,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 41614,
+      "pair_id": 38,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 42644,
+      "pair_id": 39,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 43697,
+      "pair_id": 40,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 44723,
+      "pair_id": 41,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 45770,
+      "pair_id": 42,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 46805,
+      "pair_id": 43,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 47855,
+      "pair_id": 44,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 48897,
+      "pair_id": 45,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 49910,
+      "pair_id": 46,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 50971,
+      "pair_id": 47,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 52001,
+      "pair_id": 48,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 53035,
+      "pair_id": 49,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 54074,
+      "pair_id": 50,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 55109,
+      "pair_id": 51,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 56167,
+      "pair_id": 52,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 57196,
+      "pair_id": 53,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 58247,
+      "pair_id": 54,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 59278,
+      "pair_id": 55,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 60322,
+      "pair_id": 56,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 61351,
+      "pair_id": 57,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 62401,
+      "pair_id": 58,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 63431,
+      "pair_id": 59,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 64496,
+      "pair_id": 60,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 66496,
+      "pair_id": 61,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 67533,
+      "pair_id": 62,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 68575,
+      "pair_id": 63,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 69598,
+      "pair_id": 64,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 70669,
+      "pair_id": 65,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 71686,
+      "pair_id": 66,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 72732,
+      "pair_id": 67,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 73776,
+      "pair_id": 68,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 74816,
+      "pair_id": 69,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 75857,
+      "pair_id": 70,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 76891,
+      "pair_id": 71,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 77935,
+      "pair_id": 72,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 80019,
+      "pair_id": 73,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 81059,
+      "pair_id": 74,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 82108,
+      "pair_id": 75,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 83152,
+      "pair_id": 76,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 85225,
+      "pair_id": 77,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 86276,
+      "pair_id": 78,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 87315,
+      "pair_id": 79,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 88368,
+      "pair_id": 80,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 89389,
+      "pair_id": 81,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 91483,
+      "pair_id": 82,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 92529,
+      "pair_id": 83,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 93567,
+      "pair_id": 84,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 94618,
+      "pair_id": 85,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 95657,
+      "pair_id": 86,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 96702,
+      "pair_id": 87,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 97749,
+      "pair_id": 88,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 98770,
+      "pair_id": 89,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 99819,
+      "pair_id": 90,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 100868,
+      "pair_id": 91,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 101886,
+      "pair_id": 92,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 102942,
+      "pair_id": 93,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 104111,
+      "pair_id": 94,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 105154,
+      "pair_id": 95,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 106189,
+      "pair_id": 96,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 107246,
+      "pair_id": 97,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 108268,
+      "pair_id": 98,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 109313,
+      "pair_id": 99,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 110344,
+      "pair_id": 100,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 111384,
+      "pair_id": 101,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 112401,
+      "pair_id": 102,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 113466,
+      "pair_id": 103,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 114521,
+      "pair_id": 104,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 115572,
+      "pair_id": 105,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 116591,
+      "pair_id": 106,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 117648,
+      "pair_id": 107,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 118658,
+      "pair_id": 108,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 119714,
+      "pair_id": 109,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 120769,
+      "pair_id": 110,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 121779,
+      "pair_id": 111,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 122831,
+      "pair_id": 112,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 123869,
+      "pair_id": 113,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 124914,
+      "pair_id": 114,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 125957,
+      "pair_id": 115,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 127009,
+      "pair_id": 116,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 128036,
+      "pair_id": 117,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 129079,
+      "pair_id": 118,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 130134,
+      "pair_id": 119,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 131175,
+      "pair_id": 120,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 132215,
+      "pair_id": 121,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 133277,
+      "pair_id": 122,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 135341,
+      "pair_id": 123,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 136363,
+      "pair_id": 124,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 137421,
+      "pair_id": 125,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 138457,
+      "pair_id": 126,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 139489,
+      "pair_id": 127,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 140538,
+      "pair_id": 128,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 141582,
+      "pair_id": 129,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 142613,
+      "pair_id": 130,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 143655,
+      "pair_id": 131,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 144682,
+      "pair_id": 132,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 145751,
+      "pair_id": 133,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 146804,
+      "pair_id": 134,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 147816,
+      "pair_id": 135,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 148866,
+      "pair_id": 136,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 149909,
+      "pair_id": 137,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 150952,
+      "pair_id": 138,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 151991,
+      "pair_id": 139,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 153026,
+      "pair_id": 140,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 154060,
+      "pair_id": 141,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 155084,
+      "pair_id": 142,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 156157,
+      "pair_id": 143,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 157202,
+      "pair_id": 144,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 158231,
+      "pair_id": 145,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 159274,
+      "pair_id": 146,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 160315,
+      "pair_id": 147,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 161352,
+      "pair_id": 148,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 162386,
+      "pair_id": 149,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 163442,
+      "pair_id": 150,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 164489,
+      "pair_id": 151,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 165510,
+      "pair_id": 152,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 166558,
+      "pair_id": 153,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 167557,
+      "pair_id": 154,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 168639,
+      "pair_id": 155,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 169678,
+      "pair_id": 156,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 170717,
+      "pair_id": 157,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 171773,
+      "pair_id": 158,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 172819,
+      "pair_id": 159,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 173855,
+      "pair_id": 160,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 174903,
+      "pair_id": 161,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 175942,
+      "pair_id": 162,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 176972,
+      "pair_id": 163,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 177980,
+      "pair_id": 164,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 179047,
+      "pair_id": 165,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 180101,
+      "pair_id": 166,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 181149,
+      "pair_id": 167,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 182186,
+      "pair_id": 168,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 183223,
+      "pair_id": 169,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 184267,
+      "pair_id": 170,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 185316,
+      "pair_id": 171,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 186348,
+      "pair_id": 172,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 187400,
+      "pair_id": 173,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 188427,
+      "pair_id": 174,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 189478,
+      "pair_id": 175,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 190517,
+      "pair_id": 176,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 191528,
+      "pair_id": 177,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 192593,
+      "pair_id": 178,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 193590,
+      "pair_id": 179,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 194671,
+      "pair_id": 180,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 195717,
+      "pair_id": 181,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 196712,
+      "pair_id": 182,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 197803,
+      "pair_id": 183,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 198848,
+      "pair_id": 184,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 199884,
+      "pair_id": 185,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 200928,
+      "pair_id": 186,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 201972,
+      "pair_id": 187,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 203019,
+      "pair_id": 188,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 204034,
+      "pair_id": 189,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 205070,
+      "pair_id": 190,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 206090,
+      "pair_id": 191,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 207150,
+      "pair_id": 192,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 208236,
+      "pair_id": 193,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 209243,
+      "pair_id": 194,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 210291,
+      "pair_id": 195,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 211335,
+      "pair_id": 196,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 212371,
+      "pair_id": 197,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 213416,
+      "pair_id": 198,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 214460,
+      "pair_id": 199,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 215492,
+      "pair_id": 200,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 216532,
+      "pair_id": 201,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 217576,
+      "pair_id": 202,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 218609,
+      "pair_id": 203,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 219666,
+      "pair_id": 204,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 220710,
+      "pair_id": 205,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 221721,
+      "pair_id": 206,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 222775,
+      "pair_id": 207,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 223805,
+      "pair_id": 208,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 224870,
+      "pair_id": 209,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 225895,
+      "pair_id": 210,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 226945,
+      "pair_id": 211,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 227970,
+      "pair_id": 212,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 229034,
+      "pair_id": 213,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 230053,
+      "pair_id": 214,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 231093,
+      "pair_id": 215,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 232147,
+      "pair_id": 216,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 233185,
+      "pair_id": 217,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 234228,
+      "pair_id": 218,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 235268,
+      "pair_id": 219,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 236316,
+      "pair_id": 220,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 237349,
+      "pair_id": 221,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 238393,
+      "pair_id": 222,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 239435,
+      "pair_id": 223,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 240485,
+      "pair_id": 224,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 241512,
+      "pair_id": 225,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 243598,
+      "pair_id": 226,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 244637,
+      "pair_id": 227,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 245689,
+      "pair_id": 228,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 246733,
+      "pair_id": 229,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 247765,
+      "pair_id": 230,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 248802,
+      "pair_id": 231,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 249844,
+      "pair_id": 232,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 250888,
+      "pair_id": 233,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 251915,
+      "pair_id": 234,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 252959,
+      "pair_id": 235,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 254017,
+      "pair_id": 236,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 255055,
+      "pair_id": 237,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 256091,
+      "pair_id": 238,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 257110,
+      "pair_id": 239,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 258173,
+      "pair_id": 240,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 259232,
+      "pair_id": 241,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 260259,
+      "pair_id": 242,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 261289,
+      "pair_id": 243,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 262348,
+      "pair_id": 244,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 263366,
+      "pair_id": 245,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 264420,
+      "pair_id": 246,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 265441,
+      "pair_id": 247,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 266491,
+      "pair_id": 248,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 267540,
+      "pair_id": 249,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 268569,
+      "pair_id": 250,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 269626,
+      "pair_id": 251,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 270679,
+      "pair_id": 252,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 271708,
+      "pair_id": 253,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 272749,
+      "pair_id": 254,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 274833,
+      "pair_id": 255,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 275885,
+      "pair_id": 256,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 276927,
+      "pair_id": 257,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 277967,
+      "pair_id": 258,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 279006,
+      "pair_id": 259,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 281085,
+      "pair_id": 260,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 282121,
+      "pair_id": 261,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 283157,
+      "pair_id": 262,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 284203,
+      "pair_id": 263,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 285239,
+      "pair_id": 264,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 286287,
+      "pair_id": 265,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 287327,
+      "pair_id": 266,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 288352,
+      "pair_id": 267,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 289401,
+      "pair_id": 268,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 290461,
+      "pair_id": 269,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 291504,
+      "pair_id": 270,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 292535,
+      "pair_id": 271,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 293564,
+      "pair_id": 272,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 294615,
+      "pair_id": 273,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 295665,
+      "pair_id": 274,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 296707,
+      "pair_id": 275,
+      "direction": "UP",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_UP_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 297734,
+      "pair_id": 276,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 298761,
+      "pair_id": 277,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 300863,
+      "pair_id": 278,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 301894,
+      "pair_id": 279,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 302942,
+      "pair_id": 280,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 305026,
+      "pair_id": 281,
+      "direction": "DOWN",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_DOWN_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 306079,
+      "pair_id": 282,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 307120,
+      "pair_id": 283,
+      "direction": "RIGHT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_RIGHT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 308142,
+      "pair_id": 284,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    },
+    {
+      "mode": "DRY_RUN_ONLY",
+      "start_sample": 309191,
+      "pair_id": 285,
+      "direction": "LEFT",
+      "uncalibrated_class_probability": 1.0,
+      "configured_action": "LOG_LEFT_GESTURE",
+      "description": "Example intent only; no keyboard or mouse input is sent.",
+      "executed": false
+    }
+  ],
+  "rejected": [],
+  "execution_enabled": false,
+  "confidence_warning": "Probability is uncalibrated; dry-run actions are logged only.",
+  "threshold": 0.6,
+  "refractory_seconds": 0.5,
+  "input_inference": "C:\\Users\\ASHISH\\Desktop\\acc_project\\files\\results\\diagnostics\\eog_only_fixture\\S1\\classified_inference.json",
+  "command_map": "C:\\Users\\ASHISH\\Desktop\\acc_project\\files\\config\\dry_run_command_map.example.json"
+}

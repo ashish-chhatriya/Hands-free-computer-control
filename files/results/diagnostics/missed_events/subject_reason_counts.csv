@@ -1,0 +1,7 @@
+subject,missed_reference_phases,threshold,rejected_blink_windows,median_rejected_blink_duration_samples,max_rejected_blink_duration_samples,blink_gate_overlap,below_high_trigger,insufficient_trigger_dwell,candidate_low_iou
+S1,63,8.942445605932255,298,146.5,1100,28,14,3,18
+S2,208,6.317750245912346,289,234.0,5441,135,6,8,59
+S3,77,8.025524633823535,305,139.0,582,19,10,5,43
+S4,74,5.564844994977612,261,167.0,829,18,16,5,35
+S5,293,6.8277383012938335,289,381.0,1821,219,3,8,63
+S6,169,6.39432338815073,304,192.0,1483,78,23,6,62

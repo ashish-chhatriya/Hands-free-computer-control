@@ -1,0 +1,34 @@
+{
+  "command": "python main.py --data-path ../DATASET --results-dir results/baseline --plots-dir plots/baseline --no-show",
+  "pipeline": "original ControlSignal-segmented pipeline",
+  "sampling_rate_hz": 256,
+  "preprocessing": {
+    "filter": "2nd-order Butterworth high-pass",
+    "highpass_cutoff_hz": 0.1,
+    "application": "zero-phase sosfiltfilt",
+    "derivative_units": "signal units/sample"
+  },
+  "segmentation": "contiguous ControlSignal runs: 1=forward, 2=return, 3=blink",
+  "target_matching": "verified saccade_events layout; EOG sign agreement checked per subject",
+  "labeling": {
+    "source": "TargetGA.mat",
+    "center_threshold_degrees": 2.0,
+    "center_labels_dropped_for_classification": true
+  },
+  "features": 16,
+  "models": {
+    "random_forest": {"n_estimators": 200, "random_state": 42},
+    "svm": {"kernel": "rbf", "C": 1.0, "gamma": "scale", "random_state": 42}
+  },
+  "evaluation": {
+    "method": "leave-one-subject-out",
+    "folds": 6,
+    "scaler": "StandardScaler fitted on each training fold",
+    "labeled_trials": 1779
+  },
+  "limitations": [
+    "ControlSignal.mat supplies event boundaries.",
+    "The saved accuracies are not independent-detector results.",
+    "The run simulates command mapping offline; it is not live control."
+  ]
+}

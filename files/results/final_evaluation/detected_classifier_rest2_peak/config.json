@@ -1,0 +1,72 @@
+{
+  "detector": "v2 continuous EOG detector, subject high threshold calibrated from first 10 ControlSignal saccade runs",
+  "calibration_samples_excluded_from_scoring": true,
+  "labels": "TargetGA row for the matched ControlSignal forward phase; only matched predicted-forward windows train the classifier",
+  "feature_columns": [
+    "h_mean",
+    "h_std",
+    "h_min",
+    "h_max",
+    "h_range",
+    "h_rms",
+    "h_energy",
+    "h_max_deriv",
+    "v_mean",
+    "v_std",
+    "v_min",
+    "v_max",
+    "v_range",
+    "v_rms",
+    "v_energy",
+    "v_max_deriv"
+  ],
+  "center_threshold_degrees": 2.0,
+  "pairing": "time-aware, max onset gap 1.75 s, no direction constraint",
+  "resting_threshold_units_per_sample": 2.0,
+  "event_matching_rule": "peak_in_phase",
+  "models": {
+    "RandomForest": {
+      "n_estimators": 200,
+      "random_state": 42
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale"
+    },
+    "ExtraTrees": {
+      "n_estimators": 200,
+      "random_state": 42
+    }
+  },
+  "scaler": "StandardScaler fitted on training data only",
+  "event_match_rule": "one-to-one: maximum-velocity sample must lie inside reference phase; boundary accuracy is not measured",
+  "inference_detector_inputs": [
+    "EOG horizontal",
+    "EOG vertical",
+    "sampling rate",
+    "threshold or prompted calibration intervals",
+    "resting threshold",
+    "optional classifier artifact"
+  ],
+  "limitations": [
+    "Detector thresholds were calibrated using marker-defined windows during development.",
+    "No confidence gating or live streaming evaluation.",
+    "Center targets are not a trained classifier class; predicted commands on center targets count as false commands in end-to-end precision."
+  ],
+  "deployment_model": {
+    "path": "direction_classifier.joblib",
+    "type": "ExtraTrees",
+    "fit_after_evaluation_on_all_six_subjects": true,
+    "n_training_examples": 1511,
+    "selected_by": "highest mean within-subject grouped-trial end-to-end F1",
+    "validation_mean_end_to_end_f1": 0.9167068528849377,
+    "class_counts": {
+      "LEFT": 579,
+      "RIGHT": 559,
+      "DOWN": 203,
+      "UP": 170
+    },
+    "note": "Evaluation metrics above remain fold-held-out; this final fit is for subsequent inference only."
+  }
+}

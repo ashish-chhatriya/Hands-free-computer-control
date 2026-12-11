@@ -1,0 +1,35 @@
+{
+  "models": {
+    "RandomForest": {
+      "n_estimators": 200,
+      "random_state": 42
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  },
+  "features": [
+    "h_mean",
+    "h_std",
+    "h_min",
+    "h_max",
+    "h_range",
+    "h_rms",
+    "h_energy",
+    "h_max_deriv",
+    "v_mean",
+    "v_std",
+    "v_min",
+    "v_max",
+    "v_range",
+    "v_rms",
+    "v_energy",
+    "v_max_deriv"
+  ],
+  "split": "5-fold GroupKFold within each subject; trial_id // 3 keeps each trial together",
+  "scaler": "StandardScaler fitted on training fold only",
+  "labels": "TargetGA labels from the verified original ControlSignal-based event mapping",
+  "warning": "Not an independent-detector evaluation."
+}

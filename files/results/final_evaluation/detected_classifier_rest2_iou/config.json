@@ -1,0 +1,51 @@
+{
+  "detector": "v2 continuous EOG detector, subject high threshold calibrated from first 10 ControlSignal saccade runs",
+  "calibration_samples_excluded_from_scoring": true,
+  "labels": "TargetGA row for the matched ControlSignal forward phase; only matched predicted-forward windows train the classifier",
+  "feature_columns": [
+    "h_mean",
+    "h_std",
+    "h_min",
+    "h_max",
+    "h_range",
+    "h_rms",
+    "h_energy",
+    "h_max_deriv",
+    "v_mean",
+    "v_std",
+    "v_min",
+    "v_max",
+    "v_range",
+    "v_rms",
+    "v_energy",
+    "v_max_deriv"
+  ],
+  "center_threshold_degrees": 2.0,
+  "pairing": "time-aware, max onset gap 1.75 s, no direction constraint",
+  "resting_threshold_units_per_sample": 2.0,
+  "event_matching_rule": "interval_iou",
+  "models": {
+    "RandomForest": {
+      "n_estimators": 200,
+      "random_state": 42
+    },
+    "SVM": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale"
+    }
+  },
+  "scaler": "StandardScaler fitted on training data only",
+  "event_match_rule": "one-to-one Hungarian assignment; interval IoU >= 0.10; maximize match count, then IoU",
+  "inference_detector_inputs": [
+    "EOG horizontal",
+    "EOG vertical",
+    "sampling rate",
+    "threshold scalar"
+  ],
+  "limitations": [
+    "Detector thresholds were calibrated using marker-defined windows during development.",
+    "No confidence gating or live streaming evaluation.",
+    "Center targets are not a trained classifier class; predicted commands on center targets count as false commands in end-to-end precision."
+  ]
+}

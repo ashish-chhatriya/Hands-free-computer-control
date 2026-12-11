@@ -1,0 +1,45 @@
+{
+  "intervals": [
+    {
+      "start_sample": 0,
+      "end_sample": 267
+    },
+    {
+      "start_sample": 267,
+      "end_sample": 531
+    },
+    {
+      "start_sample": 1041,
+      "end_sample": 1306
+    },
+    {
+      "start_sample": 1306,
+      "end_sample": 1570
+    },
+    {
+      "start_sample": 2080,
+      "end_sample": 2344
+    },
+    {
+      "start_sample": 2344,
+      "end_sample": 2608
+    },
+    {
+      "start_sample": 3138,
+      "end_sample": 3381
+    },
+    {
+      "start_sample": 3381,
+      "end_sample": 3645
+    },
+    {
+      "start_sample": 4176,
+      "end_sample": 4440
+    },
+    {
+      "start_sample": 4440,
+      "end_sample": 4682
+    }
+  ],
+  "provenance": "simulated from ControlSignal for validation; real deployment intervals must come from prompted calibration timing"
+}

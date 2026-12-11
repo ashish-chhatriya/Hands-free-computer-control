@@ -1,0 +1,21 @@
+{
+  "detector": "segmentation_v2.detect_velocity_events",
+  "calibration": "95th percentile of smoothed velocity within first 10 ControlSignal saccade runs",
+  "evaluation_start": "strictly after the calibration movement runs",
+  "high_threshold_units": "signal units/sample",
+  "match_rule": "one-to-one Hungarian assignment; interval IoU >= 0.10; maximize match count, then IoU",
+  "configuration": {
+    "resting_threshold": 1.0,
+    "blink_amplitude_threshold": 400.0,
+    "smoothing_samples": 5,
+    "min_trigger_samples": 5,
+    "merge_gap_seconds": 0.05,
+    "min_duration_seconds": 0.02
+  },
+  "pairing": "complete consecutive candidate pairs, first FORWARD then RETURN",
+  "random_seed": null,
+  "warnings": [
+    "This is offline evaluation; ControlSignal is not passed to the detector.",
+    "Current sequence pairing is not trained or calibrated using held-out labels."
+  ]
+}

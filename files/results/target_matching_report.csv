@@ -1,0 +1,7 @@
+layout,verified,n_events,n_forward,n_target_rows,n_nonzero_target_rows,sign_agreement,spearman_h,spearman_v,detail,subject
+saccade_events,True,900,300,600,300,0.9962476547842402,0.9863896041302678,0.9745005829770695,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.996,S1
+saccade_events,True,900,300,600,300,0.9671814671814671,0.9610738293759556,0.911203440264543,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.967,S2
+saccade_events,True,900,300,600,300,0.9646182495344506,0.9785625877178441,0.9335792739104656,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.965,S3
+saccade_events,True,900,300,600,300,0.9303201506591338,0.9396359073651416,0.8755543608697739,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.930,S4
+saccade_events,True,900,300,600,300,0.9682835820895522,0.9882701445470241,0.9318892974065385,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.968,S5
+saccade_events,True,900,300,600,300,0.9551401869158879,0.9671159233739681,0.9171838814265864,all_events: rejected (600 rows != 900 events); saccade_events: OK; EOG sign agreement 0.955,S6
